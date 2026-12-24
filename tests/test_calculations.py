@@ -1,3 +1,5 @@
+import pytest
+
 from calculations import (
     calculate_average,
     count_positive,
@@ -18,3 +20,8 @@ def test_find_max():
 def test_count_positive():
     assert count_positive([-1, 0, 1]) == 1
     assert count_positive([2, 4, 6]) == 3
+
+
+def test_calculate_average_empty_list():
+    with pytest.raises(ValueError):
+        calculate_average([])

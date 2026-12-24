@@ -1,4 +1,7 @@
 def calculate_average(numbers):
+    if len(numbers) == 0:
+        raise ValueError("Нельзя вычислить среднее пустого списка")
+
     total = 0
     for number in numbers:
         total = total + number
